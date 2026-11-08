@@ -78,7 +78,7 @@ Great engineering requires a well-rounded perspective. When I step away from the
 ---
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Px-JebaSeelan&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Px-Jebaseelan&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
 </div>
 
 <div align="center">
